@@ -520,7 +520,7 @@ The <dfn method for=FakeXRDevice>setViews(|views|, |secondaryViews|)</dfn> metho
 When <dfn method for=FakeXRDevice>disconnect()</dfn> method is called, perform the following steps:
 
     1. Remove [=FakeXRDevice/device=] from the {{Navigator/xr}}'s [=list of immersive XR devices=] as if it were disconnected.
-    1. If the [=inline XR device=] is equal to the {{FakeXRDevice}}, reset it to the default [=inline XR device=].
+    1. If the [=inline XR device=] is equal to [=FakeXRDevice/device=], reset it to the default [=inline XR device=].
 
 </div>
 
